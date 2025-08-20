@@ -1,0 +1,59 @@
+name: grocery_pos
+description: "A new Flutter project."
+publish_to: 'none' # لمنع النشر على pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # قواعد بيانات
+  sqflite: ^2.3.3+1
+  sqflite_common_ffi: ^2.3.4+4
+  path: ^1.9.0
+  path_provider: ^2.1.1
+
+  # مسح الباركود
+  mobile_scanner: ^6.0.5
+  wakelock_plus: ^1.2.10
+
+  # مكونات الواجهة
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.17
+  intl: ^0.19.0
+  timeago: ^3.7.0
+
+  # تصدير البيانات
+  csv: ^5.1.1
+  share_plus: ^7.2.1
+  file_picker: ^8.3.1
+
+  # إدارة الحالة
+  provider: ^6.1.2
+
+  # أدوات مساعدة
+  permission_handler: ^11.3.1
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# إعدادات توليد أيقونات التطبيق
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/coffee.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/coffee.png
